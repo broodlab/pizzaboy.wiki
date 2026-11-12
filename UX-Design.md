@@ -1,1 +1,1 @@
-Welcome to the pizzaboy wiki!
+[Strategy](Strategy)

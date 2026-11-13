@@ -1,3 +1,6 @@
 UX Design
-[1 .Strategy](Strategy)
-[2. Scope](Scope)
+- [Strategy](Strategy)
+- [Scope](Scope)
+- [Structure](Structure)
+- [Skeleton](Skeleton)
+- [Surface](Surface)

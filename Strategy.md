@@ -1,12 +1,3 @@
-<style>
-  .persona {
-    background: #eceff1ff;
-    border-radius: 5px;
-    padding: 10px 10px 0;
-    width: 200px;
-  }
-</style>
-
 # Strategy
 
 Pizzaboy is a web application (hereinafter also referred to as _product_) that supports the organization and execution
@@ -120,14 +111,14 @@ In summary and in addition the product consists of the following main areas / fe
 - Order Management
 - Feedback Provision
 
-# Personas
+## Personas
 
 Per role, the following personas are defined for the product.
 From now on, we will use these personas instead of roles in requirements specifications and the like.
 
-## Holly (Host)
+### Holly (Host)
 
-<img alt="Holly Brooks" class="persona" src="assets/strategy/persona_holly_brooks.svg" />
+<img alt="Holly Brooks" class="persona" src="assets/strategy/persona_holly_brooks.svg" style="background: #eceff1ff; border-radius: 5px; padding: 10px 10px 0; width: 200px;" />
 
 - __Persona Type__: Primary
 - __Name__: Holly Brooks
@@ -138,9 +129,9 @@ From now on, we will use these personas instead of roles in requirements specifi
 - __Children__: Leo and Liv
 - __Slogan__: _IT makes our life better_.
 
-## Aston (Assistant)
+### Aston (Assistant)
 
-<img alt="Aston Brooks" class="persona" src="assets/strategy/persona_aston_brooks.svg" />
+<img alt="Aston Brooks" class="persona" src="assets/strategy/persona_aston_brooks.svg" style="background: #eceff1ff; border-radius: 5px; padding: 10px 10px 0; width: 200px;" />
 
 - __Persona Type__: Secondary
 - __Name__: Aston Brooks
@@ -151,9 +142,9 @@ From now on, we will use these personas instead of roles in requirements specifi
 - __Children__: Leo and Liv
 - __Slogan__: _With analogue tools I’m still more efficient_.
 
-## Gulya (Guest)
+### Gulya (Guest)
 
-<img alt="Gulya Hayes" class="persona" src="assets/strategy/persona_gulya_hayes.svg"/>
+<img alt="Gulya Hayes" class="persona" src="assets/strategy/persona_gulya_hayes.svg" style="background: #eceff1ff; border-radius: 5px; padding: 10px 10px 0; width: 200px;" />
 
 - __Persona Type__: Primary
 - __Name__: Gulya Hayes
@@ -164,9 +155,9 @@ From now on, we will use these personas instead of roles in requirements specifi
 - __Relation to the Brooks__: Friend of Holly Brooks
 - __Slogan__: _A month of travel yields the wisdom of two years_.
 
-## Gus (Guest)
+### Gus (Guest)
 
-<img alt="Gus Parker" class="persona" src="assets/strategy/persona_gus_parker.svg" />
+<img alt="Gus Parker" class="persona" src="assets/strategy/persona_gus_parker.svg" style="background: #eceff1ff; border-radius: 5px; padding: 10px 10px 0; width: 200px;" />
 
 - __Persona Type__: Primary
 - __Name__: Gus Parker

@@ -118,7 +118,7 @@ From now on, we will use these personas instead of roles in requirements specifi
 
 ### Holly (Host)
 
-<img alt="Holly Brooks" class="persona" src="assets/strategy/persona_holly_brooks.svg" style="background: #eceff1ff; border-radius: 5px; padding: 10px 10px 0; width: 200px;" />
+<img alt="Holly Brooks" class="persona" src="assets/strategy/personas/holly_brooks.svg" width="200px" />
 
 - __Persona Type__: Primary
 - __Name__: Holly Brooks
@@ -131,7 +131,7 @@ From now on, we will use these personas instead of roles in requirements specifi
 
 ### Aston (Assistant)
 
-<img alt="Aston Brooks" class="persona" src="assets/strategy/persona_aston_brooks.svg" style="background: #eceff1ff; border-radius: 5px; padding: 10px 10px 0; width: 200px;" />
+<img alt="Aston Brooks" class="persona" src="assets/strategy/personas/aston_brooks.svg" width="200px" />
 
 - __Persona Type__: Secondary
 - __Name__: Aston Brooks
@@ -144,7 +144,7 @@ From now on, we will use these personas instead of roles in requirements specifi
 
 ### Gulya (Guest)
 
-<img alt="Gulya Hayes" class="persona" src="assets/strategy/persona_gulya_hayes.svg" style="background: #eceff1ff; border-radius: 5px; padding: 10px 10px 0; width: 200px;" />
+<img alt="Gulya Hayes" class="persona" src="assets/strategy/personas/gulya_hayes.svg" width="200px" />
 
 - __Persona Type__: Primary
 - __Name__: Gulya Hayes
@@ -157,7 +157,7 @@ From now on, we will use these personas instead of roles in requirements specifi
 
 ### Gus (Guest)
 
-<img alt="Gus Parker" class="persona" src="assets/strategy/persona_gus_parker.svg" style="background: #eceff1ff; border-radius: 5px; padding: 10px 10px 0; width: 200px;" />
+<img alt="Gus Parker" class="persona" src="assets/strategy/personas/gus_parker.svg" width="200px" />
 
 - __Persona Type__: Primary
 - __Name__: Gus Parker

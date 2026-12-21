@@ -46,14 +46,15 @@ it is an all-you-can-eat event where guests pay a fixed amount to the host at th
 
 In order for the host to use the product, they must sign up.
 Prior to that (and during subsequent sign-ins), their identity is verified and provided by an identity provider.
-During sign-up, the host can stock their inventory with common ingredients, doughs, pizza recipes, and pizza sizes
-(hereinafter referred to as _inventory items_).
+During sign-up, the host can stock their inventory with common ingredients, dough recipes, pizza recipes, and pizza
+sizes (hereinafter referred to as _inventory items_).
 
 After the sign-up the host can manage previously imported and new inventory items in the inventory section.
 
 The inventory items form the basis for the creation of an event:
 For each event, the host determines which inventory items should be available to guests when they place an order.
-Once the event begins, the guest can view the available pizza recipes and then decide which dough, extra toppings, and
+Once the event begins, the guest can view the available pizza recipes and then decide which dough recipe, extra
+toppings, and
 size they would like for their pizza.
 
 The host can copy or restart a completed event so that they are not required to create a new one from scratch.
@@ -118,7 +119,7 @@ From now on, we will use these personas instead of roles in requirements specifi
 
 ### Holly (Host)
 
-<img alt="Holly Brooks" class="persona" src="assets/strategy/personas/holly_brooks.svg" width="300px" />
+<img alt="Holly Brooks" class="persona" src="assets/strategy/personas/holly_brooks.svg" width="250px" />
 
 - __Persona Type__: Primary
 - __Name__: Holly Brooks
@@ -131,7 +132,7 @@ From now on, we will use these personas instead of roles in requirements specifi
 
 ### Aston (Assistant)
 
-<img alt="Aston Brooks" class="persona" src="assets/strategy/personas/aston_brooks.svg" width="300px" />
+<img alt="Aston Brooks" class="persona" src="assets/strategy/personas/aston_brooks.svg" width="250px" />
 
 - __Persona Type__: Secondary
 - __Name__: Aston Brooks
@@ -144,7 +145,7 @@ From now on, we will use these personas instead of roles in requirements specifi
 
 ### Gulya (Guest)
 
-<img alt="Gulya Hayes" class="persona" src="assets/strategy/personas/gulya_hayes.svg" width="300px" />
+<img alt="Gulya Hayes" class="persona" src="assets/strategy/personas/gulya_hayes.svg" width="250px" />
 
 - __Persona Type__: Primary
 - __Name__: Gulya Hayes
@@ -157,7 +158,7 @@ From now on, we will use these personas instead of roles in requirements specifi
 
 ### Gus (Guest)
 
-<img alt="Gus Parker" class="persona" src="assets/strategy/personas/gus_parker.svg" width="300px" />
+<img alt="Gus Parker" class="persona" src="assets/strategy/personas/gus_parker.svg" width="250px" />
 
 - __Persona Type__: Primary
 - __Name__: Gus Parker
